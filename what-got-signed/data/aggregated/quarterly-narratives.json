@@ -8,13 +8,13 @@
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 5
+          "order_count": 6
         }
       ],
-      "total_order_count": 5,
-      "summary": "In the final quarter of 2026, President Trump concentrated executive action on a blend of economic relief, international sanctions, and social welfare initiatives. Key moves included emergency tax relief on diesel fuel aimed at supporting agricultural and transportation sectors, alongside sanctions targeting Russia and Iran that intertwined trade policy with geopolitical strategy. Concurrently, the administration addressed domestic concerns by advancing women's health outcomes and seeking to reduce housing costs, while also enhancing federal contracting efficiency. These orders collectively reflected a drive to balance economic recovery, infrastructure support, and international pressure within a complex policy landscape.",
-      "potential_impact": "The executive actions sought to benefit a diverse set of populations, including agricultural workers, rural communities, women, and patients with varied health conditions, signaling an attempt to address both economic and social needs. However, observers raised concerns that tax deferrals might favor larger businesses over small farmers and independent workers, while sanctions and tariff increases risked job losses among energy sector employees and disruptions for corporations reliant on imports. Additionally, the focus on women’s health, though important, may inadvertently overlook intersecting disparities, and the complexities in federal contracting and compliance could impose burdens on smaller companies and certain international communities.",
-      "generated_at": "2026-11-25T22:03:23.308Z",
+      "total_order_count": 6,
+      "summary": "In the final quarter of 2026, President Trump’s executive actions reflected a blend of economic relief efforts and strategic geopolitical positioning. Among six orders, a notable focus emerged on providing emergency tax relief for diesel fuel, aiming to ease financial pressures on agricultural and transportation sectors. Simultaneously, sanctions and tariffs targeted Russia and Iran, signaling a continued firm stance on international trade and security. Health and housing also featured, with initiatives to advance women's health and reduce housing costs, while federal contracting procedures were tightened and cultural legacy preserved through renaming geographic features. This mix highlighted priorities balancing domestic economic recovery, rural development, and assertive foreign policy.",
+      "potential_impact": "These orders aimed to support a broad range of populations, including agricultural workers, rural communities, women, and patients with various health challenges, potentially improving access to resources and services. However, concerns surfaced about the diesel tax relief possibly favoring larger businesses and complicating compliance for smaller farmers and transporters. Energy sector workers and employees of large corporations faced risks from increased tariffs and sanctions, while certain foreign nationals experienced heightened scrutiny. Additionally, indigenous communities viewed some measures with apprehension, reflecting tensions between economic and cultural interests amid evolving federal policies.",
+      "generated_at": "2026-12-10T03:49:39.471Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -1031,5 +1031,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-11-25T22:03:23.308Z"
+  "generated_at": "2026-12-10T03:49:39.471Z"
 }

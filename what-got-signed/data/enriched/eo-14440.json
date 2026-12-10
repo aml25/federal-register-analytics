@@ -1,0 +1,40 @@
+{
+  "document_number": "2026-25042",
+  "executive_order_number": "14440",
+  "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
+  "abstract": null,
+  "signing_date": "2026-12-04",
+  "publication_date": "2026-12-09",
+  "president": {
+    "identifier": "donald-trump",
+    "name": "Donald Trump"
+  },
+  "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
+  "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-25042.pdf",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-25042.txt",
+  "enrichment": {
+    "summary": "This executive order officially renames the San Bernardino National Forest to John Wayne National Forest and Santiago Peak to John Wayne Peak, both located in California, to honor the legacy of American icon John Wayne. The order directs the Secretary of the Interior to carry out the renaming in accordance with federal law.",
+    "theme_ids": [
+      "public-lands-management",
+      "american-heritage-patriotism"
+    ],
+    "impacted_populations": {
+      "positive_ids": [
+        "white-americans",
+        "specific-state-populations"
+      ],
+      "negative_ids": [
+        "native-americans-indigenous-peoples",
+        "tribal-communities-reservations"
+      ]
+    },
+    "potential_concerns": [
+      "Renaming prominent geographic features in California to honor John Wayne may be perceived as disregarding or erasing Indigenous heritage, directly impacting Native Americans and tribal communities in the region.",
+      "The executive order could generate cultural and historical controversy among differing demographic groups, particularly causing division between White Americans who may view this as patriotic and Native Americans who may see it as a form of cultural imposition or erasure.",
+      "Changing widely recognized place names could create confusion or logistical challenges for state agencies, local governments, and the public within California, including residents who identify closely with the original names and their histories.",
+      "This order may unintentionally exacerbate tensions around public lands management by elevating a symbol tied to a particular cultural narrative while marginalizing others, potentially impacting community cohesion within specific-state-populations in California."
+    ],
+    "enriched_at": "2026-12-10T03:49:31.085Z",
+    "model_used": "gpt-4.1-mini"
+  }
+}

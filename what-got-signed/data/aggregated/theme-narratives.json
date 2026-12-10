@@ -875,6 +875,22 @@
       "model_used": "gpt-4.1-mini"
     },
     {
+      "theme_id": "american-heritage-patriotism",
+      "theme_name": "American Heritage / Patriotism",
+      "order_count": 23,
+      "presidents": [
+        {
+          "president_id": "donald-trump",
+          "president_name": "Donald Trump",
+          "order_count": 23
+        }
+      ],
+      "summary": "During the Trump administration, executive orders themed around American heritage and patriotism emphasized a restoration of traditional symbols, narratives, and institutions perceived as embodying national greatness. This agenda included rebranding efforts, commemorations of historical milestones, and educational directives promoting patriotic interpretations of U.S. history. The administration sought to elevate military honor, reinforce citizenship values, and reshape public education by challenging what it described as ‘radical indoctrination,’ aiming to foster a unifying national identity rooted in a specific historical perspective.",
+      "potential_impact": "These orders aimed to benefit military personnel, veterans, and segments of the educational system by promoting patriotic values and national pride. However, concerns arose that the emphasis on a singular, traditional narrative might marginalize Native American, African American, Hispanic, and other minority communities by minimizing systemic injustices and diverse historical experiences. Critics also worried that educational restrictions could limit academic freedom, while symbolic changes might alienate some populations and complicate operational aspects for federal employees and international partners.",
+      "generated_at": "2026-12-10T03:49:44.115Z",
+      "model_used": "gpt-4.1-mini"
+    },
+    {
       "theme_id": "climate-change-policy",
       "theme_name": "Climate Change Policy",
       "order_count": 22,
@@ -927,19 +943,29 @@
       "model_used": "gpt-4.1-mini"
     },
     {
-      "theme_id": "american-heritage-patriotism",
-      "theme_name": "American Heritage / Patriotism",
+      "theme_id": "public-lands-management",
+      "theme_name": "Public Lands Management",
       "order_count": 22,
       "presidents": [
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 22
+          "order_count": 19
+        },
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
+          "order_count": 2
+        },
+        {
+          "president_id": "joe-biden",
+          "president_name": "Joseph R. Biden Jr.",
+          "order_count": 1
         }
       ],
-      "summary": "The executive orders under the American Heritage and Patriotism theme, exclusively issued during the Trump administration, focused heavily on reinforcing traditional symbols, narratives, and institutions associated with national pride. These directives sought to elevate patriotic education by promoting a specific historical perspective, emphasize military strength, and restore iconic federal symbols and architecture. The approach combined cultural reaffirmation with administrative actions aimed at shaping public memory and identity, reflecting a concerted effort to prioritize a unifying, though contested, vision of American greatness and heritage.",
-      "potential_impact": "These orders primarily aimed to bolster the morale and recognition of military personnel, veterans, and educational communities by embedding patriotic themes into curricula and federal symbolism. However, critics raised concerns that the emphasis on a singular patriotic narrative risked marginalizing minority populations, including African Americans, Native Americans, and Hispanic communities, by downplaying systemic injustices and diverse historical experiences. Additionally, the focus on traditional iconography and patriotic symbolism sparked debates about inclusivity and the politicization of education and public institutions, highlighting tensions over whose heritage is celebrated.",
-      "generated_at": "2026-09-22T17:26:55.349Z",
+      "summary": "Public lands management has emerged as a contested arena where executive actions reflect differing priorities across administrations. Early orders under Obama emphasized climate change preparedness and ecosystem restoration, aiming to protect natural resources and vulnerable habitats. In contrast, the Trump administration issued a majority of the 22 orders, focusing largely on deregulation, expanding resource extraction, and reducing federal land protections to promote economic development. Biden’s more recent order signals renewed emphasis on forest health and community resilience, highlighting the ongoing tension between conservation goals and economic interests tied to land use.",
+      "potential_impact": "These executive orders aimed to influence a diverse range of communities, including rural populations, agricultural workers, tribal nations, and small businesses dependent on public lands. While some sought to enhance economic opportunities through resource development, others raised concerns about environmental degradation and the undermining of indigenous cultural sites. Observers worried that shifting land protections could disproportionately impact environmental justice communities and tribal groups, potentially exacerbating social inequities and straining relationships between federal agencies and local stakeholders.",
+      "generated_at": "2026-12-10T03:49:48.163Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -997,32 +1023,6 @@
       "summary": "Executive orders addressing counterterrorism have evolved to balance national security priorities with complex diplomatic and human rights considerations. Early efforts under George W. Bush established support frameworks for conflict zones like Afghanistan, while the Obama administration emphasized detainee policy reforms, transparency, and strategic communications. The Trump administration intensified sanctions, travel restrictions, and designations of foreign terrorist organizations, reflecting a more aggressive posture. Biden’s recent orders have focused on transparency and safeguarding intelligence activities, signaling a cautious recalibration. Across administrations, these orders reveal an ongoing tension between security imperatives and adherence to legal and ethical standards.",
       "potential_impact": "These executive actions aimed to protect U.S. citizens and military personnel while addressing threats from foreign nationals and specific countries. However, they also raised concerns about adverse effects on detainees, refugees, and Muslim communities, potentially exacerbating vulnerabilities and fueling perceptions of discrimination. The complexity of counterterrorism policies has implications for international aid recipients, diplomatic relations, and human rights, with critics highlighting risks of prolonged detention without due process, limited transparency, and challenges in balancing security with civil liberties.",
       "generated_at": "2026-02-09T03:31:26.802Z",
-      "model_used": "gpt-4.1-mini"
-    },
-    {
-      "theme_id": "public-lands-management",
-      "theme_name": "Public Lands Management",
-      "order_count": 21,
-      "presidents": [
-        {
-          "president_id": "donald-trump",
-          "president_name": "Donald Trump",
-          "order_count": 18
-        },
-        {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 2
-        },
-        {
-          "president_id": "joe-biden",
-          "president_name": "Joseph R. Biden Jr.",
-          "order_count": 1
-        }
-      ],
-      "summary": "Executive actions on public lands management reveal a marked shift in priorities across administrations, reflecting differing balances between conservation and resource development. The Obama administration emphasized environmental protection and climate preparedness, focusing on restoring ecosystems like the Chesapeake Bay. In contrast, the Trump administration pursued aggressive deregulation to promote resource extraction, timber production, and recreational access, often revisiting federal land protections. Biden’s approach signals a renewed commitment to strengthening forest health and local economies, attempting to reconcile economic and environmental goals amid competing interests.",
-      "potential_impact": "These orders aimed to influence a diverse array of communities, from rural and coastal populations to tribal groups and agricultural workers, each facing potential benefits and challenges. While some policies sought to bolster economic opportunities for energy and small business sectors, concerns arose about negative effects on environmental justice communities and tribal lands. The tension between expanding resource development and preserving cultural and ecological values raised apprehensions about equitable inclusion, regulatory burdens, and the risk of undermining long-term sustainability for vulnerable populations.",
-      "generated_at": "2026-10-02T18:08:05.376Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -4956,5 +4956,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-11-25T22:03:33.365Z"
+  "generated_at": "2026-12-10T03:49:48.165Z"
 }
