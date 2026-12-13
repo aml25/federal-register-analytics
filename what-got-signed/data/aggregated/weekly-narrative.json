@@ -1,9 +1,25 @@
 {
   "week": "2026-W50",
   "date_range": "December 7–13, 2026",
-  "narrative": "",
-  "orders": [],
-  "top_themes": [],
-  "generated_at": "2026-12-10T03:49:48.278Z",
-  "model_used": ""
+  "narrative": "During the week of December 7–13, 2026, President Donald Trump signed a single executive order, EO 14441, which established an order of succession within the Department of Justice. This directive aimed to clarify leadership continuity and enhance federal law enforcement operations by specifying the sequence of officials authorized to act in the department’s leadership during vacancies or absences. No other executive orders were issued during this period.",
+  "orders": [
+    {
+      "number": "14441",
+      "title": "Providing an Order of Succession Within the Department of Justice",
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+      "president_name": "Donald Trump"
+    }
+  ],
+  "top_themes": [
+    {
+      "id": "order-of-succession",
+      "name": "Order of Succession"
+    },
+    {
+      "id": "federal-law-enforcement",
+      "name": "Federal Law Enforcement"
+    }
+  ],
+  "generated_at": "2026-12-13T04:58:28.043Z",
+  "model_used": "gpt-4.1-mini"
 }

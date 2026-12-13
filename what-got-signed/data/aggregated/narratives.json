@@ -5,10 +5,10 @@
       "president_name": "Donald Trump",
       "term_start": 2025,
       "term_end": "present",
-      "order_count": 290,
-      "summary": "Since assuming office in 2025, President Trump has issued 290 executive orders focused on reshaping government operations through aggressive deregulation, tariff impositions, and enhanced national security measures. His administration prioritizes border and homeland security, economic competitiveness, and revitalizing the defense industrial base, while emphasizing government efficiency and interagency coordination. The early surge of orders aimed to streamline federal processes and tighten border controls, progressing toward bolstering military readiness and asserting an 'America First' stance in trade and foreign policy. Energy independence and regulatory reform remain consistent themes throughout his term, reflecting a comprehensive effort to realign federal priorities with nationalist and economic objectives.",
-      "potential_impact": "These orders primarily aim to benefit small business owners, military personnel, and American workers in manufacturing and defense sectors by promoting economic growth and national security. However, the administration’s rollback of diversity programs and environmental protections raises concerns about adverse effects on racial minorities, environmental justice communities, and marginalized populations. Restrictions on immigration and refugee programs, combined with heightened border enforcement, impose challenges for undocumented immigrants and asylum seekers. Additionally, critics warn that politicizing federal law enforcement and limiting content moderation could erode public trust and complicate efforts to address misinformation, impacting U.S. citizens broadly.",
-      "generated_at": "2026-12-10T03:49:35.462Z",
+      "order_count": 291,
+      "summary": "Since taking office in 2025, President Trump has issued 291 executive orders that emphasize a robust America First approach, targeting economic sovereignty, national security, and government efficiency. Early efforts focus heavily on border and homeland security, while subsequent directives advance deregulation, bolstering the defense industrial base, and asserting tariff policies to protect domestic industries. The administration systematically rescinds prior policies deemed restrictive or politically motivated, prioritizing streamlined governance and reinforcing patriotic themes. Military readiness and energy independence remain consistent threads, with notable attention to reasserting U.S. leadership in technology and digital finance.",
+      "potential_impact": "These orders primarily aim to benefit small business owners, military personnel, and working-age citizens by fostering economic competitiveness and national defense. However, critics highlight that deregulation and rescission of diversity and environmental initiatives may disproportionately disadvantage marginalized groups, including racial and ethnic minorities, undocumented immigrants, and environmental justice communities. Potentially increased burdens on consumers and technology sectors, alongside tightened immigration enforcement and reduced international cooperation, raise concerns about long-term social equity, public health, and global standing, suggesting a complex balance of gains and challenges across diverse populations.",
+      "generated_at": "2026-12-13T04:58:16.139Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -56,5 +56,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-10T03:49:35.463Z"
+  "generated_at": "2026-12-13T04:58:16.139Z"
 }

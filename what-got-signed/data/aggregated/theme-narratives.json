@@ -474,6 +474,32 @@
       "model_used": "gpt-4.1-mini"
     },
     {
+      "theme_id": "federal-law-enforcement",
+      "theme_name": "Federal Law Enforcement",
+      "order_count": 33,
+      "presidents": [
+        {
+          "president_id": "donald-trump",
+          "president_name": "Donald Trump",
+          "order_count": 19
+        },
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
+          "order_count": 7
+        },
+        {
+          "president_id": "joe-biden",
+          "president_name": "Joseph R. Biden Jr.",
+          "order_count": 7
+        }
+      ],
+      "summary": "Federal law enforcement executive orders reveal evolving priorities across administrations, balancing enforcement, public safety, and institutional integrity. While Obama’s directives emphasized coordination and structural clarity within justice agencies, Trump’s tenure marked an assertive expansion of enforcement actions, including market integrity and crime emergencies, often intertwining national security and economic interests. Biden’s approach introduced focused reforms addressing public trust, gun violence, and indigenous communities, reflecting attempts to enhance accountability and community safety. These shifting strategies illustrate the complex interplay between strengthening federal law enforcement capabilities and responding to contemporary societal challenges.",
+      "potential_impact": "These orders predominantly aimed to empower federal law enforcement officers and support crime victims, shaping the landscape of public safety and justice. However, they also raised concerns about negative effects on undocumented immigrants, low-income populations, and businesses, with some enforcement measures potentially intensifying risks for vulnerable groups. Balancing the protection of civil servants and citizens against the unintended consequences of aggressive prosecution or expanded immunities remains a delicate issue, highlighting tensions between security objectives and safeguarding individual rights within diverse communities.",
+      "generated_at": "2026-12-13T04:58:22.856Z",
+      "model_used": "gpt-4.1-mini"
+    },
+    {
       "theme_id": "federal-labor-management-relations",
       "theme_name": "Federal Labor-Management Relations",
       "order_count": 32,
@@ -497,32 +523,6 @@
       "summary": "Federal labor-management relations have been shaped by a dynamic interplay of executive actions reflecting divergent administrative priorities. Earlier orders under the Obama administration emphasized protecting union members and ensuring nondisplacement of qualified workers in federal contracting, fostering cooperative labor-management forums and dispute resolution boards. In contrast, the Trump administration pursued efficiency and transparency by curtailing union influence, revoking prior protections, and imposing stricter controls on union-related spending and contractor obligations. The Biden administration moved to restore and expand worker protections, raising minimum wages for federal contractors and strengthening labor organizing rights, signaling a renewed focus on empowering unions and addressing labor disputes through emergency boards.",
       "potential_impact": "These executive orders primarily aimed to influence union members, federal contractors, and transportation workers by shaping the balance of power in federal labor relations. While some orders sought to enhance worker protections and raise awareness of labor rights, concerns arose about compliance burdens, potential reductions in employee engagement, and uneven enforcement across agencies. Federal contractors faced increased administrative responsibilities and constraints that could affect contract competitiveness and labor dynamics, with implications for working-age adults navigating contractor transitions and labor disputes in both urban and suburban settings.",
       "generated_at": "2026-02-09T03:31:10.939Z",
-      "model_used": "gpt-4.1-mini"
-    },
-    {
-      "theme_id": "federal-law-enforcement",
-      "theme_name": "Federal Law Enforcement",
-      "order_count": 32,
-      "presidents": [
-        {
-          "president_id": "donald-trump",
-          "president_name": "Donald Trump",
-          "order_count": 18
-        },
-        {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 7
-        },
-        {
-          "president_id": "joe-biden",
-          "president_name": "Joseph R. Biden Jr.",
-          "order_count": 7
-        }
-      ],
-      "summary": "Federal law enforcement executive orders have reflected varied presidential priorities, ranging from strengthening financial fraud enforcement and enhancing operational succession plans to addressing public safety and crime emergencies. The Obama administration emphasized interagency coordination and medical preparedness, while the Trump era focused heavily on market integrity, election security, and crime reduction initiatives. President Biden’s orders highlight community safety, gun violence reduction, and accountability in policing, signaling a shift toward balancing enforcement with public trust and indigenous justice concerns. Across administrations, these orders reveal evolving strategies to adapt federal law enforcement to emerging challenges and societal expectations.",
-      "potential_impact": "These executive orders aimed to bolster federal law enforcement officers' authority and resources while seeking to protect crime victims and federal employees, with some extending benefits to state and local officers and underserved urban communities. However, concerns emerged about potential adverse effects on undocumented immigrants, low-income populations, and certain business sectors, as intensified enforcement and regulatory measures could lead to unintended hardships. Observers also noted risks related to expanded international law enforcement immunities and interagency coordination complexities, which might affect privacy, accountability, and equitable access to protections for vulnerable groups.",
-      "generated_at": "2026-04-03T13:57:50.848Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -1606,7 +1606,7 @@
     {
       "theme_id": "order-of-succession",
       "theme_name": "Order of Succession",
-      "order_count": 14,
+      "order_count": 15,
       "presidents": [
         {
           "president_id": "joe-biden",
@@ -1614,13 +1614,13 @@
           "order_count": 6
         },
         {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 3
-        },
-        {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
+          "order_count": 4
+        },
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
           "order_count": 3
         },
         {
@@ -1629,9 +1629,9 @@
           "order_count": 2
         }
       ],
-      "summary": "Executive orders addressing the order of succession have evolved to clarify and amend leadership hierarchies across key federal departments, reflecting each administration’s approach to ensuring continuity in governance. While earlier orders focused on establishing clear chains within agriculture and transportation, recent actions under the Biden administration have expanded succession protocols to include cybersecurity and budget offices, signaling an increased emphasis on emerging priorities. These orders balance legal frameworks and presidential discretion to maintain operational stability, though they reveal ongoing challenges in reconciling formal succession rules with the practical demands of departmental leadership.",
-      "potential_impact": "The succession orders primarily aim to benefit political appointees and federal law enforcement by providing clear leadership pathways during transitions, which is crucial for maintaining consistent policy enforcement and operational readiness. However, concerns arise about potential leadership gaps and internal competition, especially when acting officials are excluded or when succession lines may marginalize qualified leaders. Such dynamics could affect federal employees’ morale and the efficacy of departments responsible for critical functions like homeland security and transportation, highlighting the delicate interplay between legal mandates and effective governance.",
-      "generated_at": "2025-12-15T08:45:58.362Z",
+      "summary": "Executive orders on the order of succession have evolved to clarify leadership continuity across federal departments, reflecting each administration’s approach to ensuring operational stability. From George W. Bush’s early adjustments in agriculture and transportation to Biden’s broader scope covering justice, defense, and cybersecurity, these orders prioritize clear protocols for interim leadership. While emphasizing formal succession lines, presidents have balanced legal constraints and discretion, shaping who steps into critical roles during vacancies and how departmental functions persist under transition.",
+      "potential_impact": "These succession orders aim to provide clarity and continuity for political appointees, law enforcement, and specialized federal personnel, ensuring leadership stability in times of sudden vacancies. However, concerns arise around potential internal competition, exclusion of acting officials, and overconcentration of power in certain offices, which may create leadership gaps or diminish operational effectiveness. The perceived politicization and lack of diversity in succession planning could affect trust and inclusivity within departments charged with maintaining public safety and infrastructure.",
+      "generated_at": "2026-12-13T04:58:26.045Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -4956,5 +4956,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-10T03:49:48.165Z"
+  "generated_at": "2026-12-13T04:58:26.047Z"
 }
