@@ -5,10 +5,10 @@
       "president_name": "Donald Trump",
       "term_start": 2025,
       "term_end": "present",
-      "order_count": 291,
-      "summary": "Since taking office in 2025, President Trump has issued 291 executive orders that emphasize a robust America First approach, targeting economic sovereignty, national security, and government efficiency. Early efforts focus heavily on border and homeland security, while subsequent directives advance deregulation, bolstering the defense industrial base, and asserting tariff policies to protect domestic industries. The administration systematically rescinds prior policies deemed restrictive or politically motivated, prioritizing streamlined governance and reinforcing patriotic themes. Military readiness and energy independence remain consistent threads, with notable attention to reasserting U.S. leadership in technology and digital finance.",
-      "potential_impact": "These orders primarily aim to benefit small business owners, military personnel, and working-age citizens by fostering economic competitiveness and national defense. However, critics highlight that deregulation and rescission of diversity and environmental initiatives may disproportionately disadvantage marginalized groups, including racial and ethnic minorities, undocumented immigrants, and environmental justice communities. Potentially increased burdens on consumers and technology sectors, alongside tightened immigration enforcement and reduced international cooperation, raise concerns about long-term social equity, public health, and global standing, suggesting a complex balance of gains and challenges across diverse populations.",
-      "generated_at": "2026-12-13T04:58:16.139Z",
+      "order_count": 292,
+      "summary": "President Donald Trump's prolific issuance of 292 executive orders since 2025 reflects a concerted effort to reshape federal governance through an aggressive focus on economic nationalism, regulatory rollback, and national security. Early priorities emphasized government efficiency and border security, evolving into a robust agenda targeting tariffs, trade policies, and defense readiness. This administration pursues an America First doctrine that seeks to strengthen domestic industries and military capabilities while retracting from international commitments and revising federal workforce policies, all underpinned by a desire to streamline government operations and reinforce patriotic values.",
+      "potential_impact": "These executive actions predominantly aim to benefit small business owners, military personnel, and working-age Americans through deregulation and enhanced security measures, but they also raise significant concerns for various vulnerable groups. Environmental justice communities, undocumented immigrants, and minority populations may face heightened challenges due to the dismantling of equity programs and stricter immigration controls. Meanwhile, consumers and some corporate sectors may encounter adverse effects from increased tariffs and regulatory shifts. Observers caution that the broad targeting of prior federal initiatives risks undermining social protections, public health, and inclusive governance, with implications for both domestic cohesion and international relations.",
+      "generated_at": "2026-12-15T10:26:01.521Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -56,5 +56,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-13T04:58:16.139Z"
+  "generated_at": "2026-12-15T10:26:01.521Z"
 }

@@ -1,0 +1,47 @@
+{
+  "document_number": "2026-25588",
+  "executive_order_number": "14442",
+  "title": "Protecting Americans From Foreign Extremism",
+  "abstract": null,
+  "signing_date": "2026-12-09",
+  "publication_date": "2026-12-15",
+  "president": {
+    "identifier": "donald-trump",
+    "name": "Donald Trump"
+  },
+  "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+  "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25588.pdf",
+  "raw_text_url": "https://www.federalregister.gov/documents/full_text/text/2026/12/15/2026-25588.txt",
+  "enrichment": {
+    "summary": "This executive order directs U.S. officials to prevent the entry of foreign individuals who support or engage in extremist or harmful activities such as sex crimes, human trafficking, violence, or hostility toward Americans. It requires visa officers to carefully consider these factors when issuing visas to protect the safety and security of the American people.",
+    "theme_ids": [
+      "visa-policy",
+      "border-security",
+      "counterterrorism",
+      "human-trafficking",
+      "violence-against-women"
+    ],
+    "impacted_populations": {
+      "positive_ids": [
+        "law-enforcement-officers-federal",
+        "law-enforcement-officers-state-local",
+        "crime-victims"
+      ],
+      "negative_ids": [
+        "foreign-nationals-general",
+        "visa-holders-work-student-tourist",
+        "asylum-seekers",
+        "refugees"
+      ]
+    },
+    "potential_concerns": [
+      "This order may lead to visa denials or enhanced scrutiny of asylum seekers and refugees based on broad and potentially subjective criteria, raising due process and fairness concerns.",
+      "The expanded screening targeting foreign nationals who hold or advocate certain beliefs might inadvertently profile or discriminate against individuals based on political or cultural viewpoints.",
+      "Visa holders, including students and workers, from certain countries could face disproportionate barriers, impacting international education, cultural exchange, and workforce participation.",
+      "The order’s focus on extremist beliefs and hostility toward Americans could complicate the adjudication process for consular officers, increasing administrative burdens and potential for inconsistent application.",
+      "While intended to protect crime victims and law enforcement officers by preventing entry of harmful actors, the broad scope of 'extremism' might exclude low-risk individuals and undermine legitimate immigration pathways."
+    ],
+    "enriched_at": "2026-12-15T10:25:56.666Z",
+    "model_used": "gpt-4.1-mini"
+  }
+}

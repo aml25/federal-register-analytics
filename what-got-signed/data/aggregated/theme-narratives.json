@@ -528,12 +528,12 @@
     {
       "theme_id": "border-security",
       "theme_name": "Border Security",
-      "order_count": 31,
+      "order_count": 32,
       "presidents": [
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 30
+          "order_count": 31
         },
         {
           "president_id": "barack-obama",
@@ -541,9 +541,9 @@
           "order_count": 1
         }
       ],
-      "summary": "Executive actions on border security have predominantly reflected a stringent enforcement approach, with nearly all orders issued during one administration emphasizing tighter controls, enhanced law enforcement roles, and measures to curb illicit cross-border activities. These orders focused on accelerating permit approvals for infrastructure, designating criminal organizations as terrorist entities, and imposing tariffs related to border security. The policies aimed to fortify national security and regulate border crossings but often rolled back prior diversity and environmental protections, signaling a shift toward prioritizing security and economic interests over broader social considerations.",
-      "potential_impact": "These orders sought to bolster safety and economic stability for border communities, federal and local law enforcement, and U.S. citizens, yet they also raised concerns about adverse effects on undocumented immigrants, asylum seekers, and refugees facing stricter enforcement and reduced protections. Small business owners and marginalized groups, including Hispanic and Latino populations, were among those potentially disadvantaged by regulatory rollbacks and intensified enforcement, highlighting tensions between security objectives and civil liberties, environmental justice, and equitable opportunity.",
-      "generated_at": "2026-08-11T14:13:38.026Z",
+      "summary": "Border security executive orders have predominantly reflected a stringent enforcement approach, particularly under the Trump administration, which issued 31 of the 32 orders on this theme. These actions emphasized strengthening border infrastructure, designating criminal organizations as terrorist threats, and imposing duties to curb illicit drug flow, aiming to fortify national security and regulatory control. In contrast, the single Obama-era order focused more on personnel appointments within the foreign service, highlighting a less enforcement-centric perspective. This contrast underscores a shift toward aggressive border management and legal restrictions in recent years, shaping the policy landscape on immigration and cross-border activities.",
+      "potential_impact": "These executive orders sought to benefit border and law enforcement communities by enhancing security measures and operational efficiency. However, they also raised concerns for undocumented immigrants, asylum seekers, and refugees facing tightened restrictions and legal barriers. Hispanic and Latino populations were particularly affected, with fears of increased profiling and civil liberties challenges. Additionally, small business owners and consumers confronted regulatory changes that could create economic uncertainty, while environmental and tribal communities risked adverse effects from expedited infrastructure projects near borders.",
+      "generated_at": "2026-12-15T10:26:10.220Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -969,6 +969,37 @@
       "model_used": "gpt-4.1-mini"
     },
     {
+      "theme_id": "counterterrorism",
+      "theme_name": "Counterterrorism",
+      "order_count": 22,
+      "presidents": [
+        {
+          "president_id": "donald-trump",
+          "president_name": "Donald Trump",
+          "order_count": 13
+        },
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
+          "order_count": 6
+        },
+        {
+          "president_id": "joe-biden",
+          "president_name": "Joseph R. Biden Jr.",
+          "order_count": 2
+        },
+        {
+          "president_id": "george-w-bush",
+          "president_name": "George W. Bush",
+          "order_count": 1
+        }
+      ],
+      "summary": "Counterterrorism executive actions have evolved through administrations, reflecting shifting priorities and strategies. Early efforts under George W. Bush focused on supporting Afghanistan post-9/11, while Barack Obama emphasized detainee policy reform and interagency coordination to balance security with human rights. The Trump administration markedly expanded orders targeting foreign nationals and specific countries with enhanced vetting, sanctions, and designation of terrorist organizations, emphasizing strict border controls and sanctions. The Biden administration’s more recent orders seek to enhance intelligence safeguards and revisit historical terrorism-related documents, signaling a nuanced approach balancing transparency and security.",
+      "potential_impact": "These orders aimed to protect U.S. citizens, military personnel, and intelligence communities by strengthening national security frameworks, yet they also imposed stringent measures affecting foreign nationals, refugees, and asylum seekers. The focus on detention policies and designations of terrorist organizations notably impacted Muslim populations and specific countries, raising concerns about due process and human rights. Observers highlighted potential risks of prolonged detention, diplomatic tensions, and the challenge of balancing security with civil liberties, as well as the broader effects on vulnerable populations caught in counterterrorism efforts.",
+      "generated_at": "2026-12-15T10:26:14.257Z",
+      "model_used": "gpt-4.1-mini"
+    },
+    {
       "theme_id": "government-reorganization",
       "theme_name": "Government Reorganization",
       "order_count": 21,
@@ -992,37 +1023,6 @@
       "summary": "Executive orders on government reorganization have reflected varied presidential priorities, with a notable increase during the Trump administration emphasizing streamlining and restructuring the executive branch. While Obama’s orders often focused on creating or enhancing specialized councils to address urban affairs, health reform, and Native American issues, Trump’s approach centered on consolidating agencies, optimizing workforce efficiency, and redefining succession protocols. Biden’s comparatively fewer orders have involved revoking prior actions and addressing pandemic-related public health preparedness, highlighting a shift towards rebuilding and modernizing government functions. Across administrations, these reorganizations aimed to boost interagency coordination and policy implementation, particularly around economic, health, and urban development goals, though the complexity of such efforts sometimes introduced new challenges.",
       "potential_impact": "These executive orders sought to benefit a diverse range of groups, including low-income families, local and state governments, and workers in renewable energy and technology sectors, by aiming to enhance government responsiveness and policy focus. However, concerns arose about potential negative effects on federal employees facing restructuring, as well as on small business owners and urban communities who might experience increased bureaucratic hurdles or unintended consequences like gentrification. Observers noted that shifting priorities could disrupt established programs, with risks of delayed service delivery and uneven support for vulnerable populations, underscoring the delicate balance between efficiency and inclusivity in government reorganization efforts.",
       "generated_at": "2025-12-15T08:44:55.029Z",
-      "model_used": "gpt-4.1-mini"
-    },
-    {
-      "theme_id": "counterterrorism",
-      "theme_name": "Counterterrorism",
-      "order_count": 21,
-      "presidents": [
-        {
-          "president_id": "donald-trump",
-          "president_name": "Donald Trump",
-          "order_count": 12
-        },
-        {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 6
-        },
-        {
-          "president_id": "joe-biden",
-          "president_name": "Joseph R. Biden Jr.",
-          "order_count": 2
-        },
-        {
-          "president_id": "george-w-bush",
-          "president_name": "George W. Bush",
-          "order_count": 1
-        }
-      ],
-      "summary": "Executive orders addressing counterterrorism have evolved to balance national security priorities with complex diplomatic and human rights considerations. Early efforts under George W. Bush established support frameworks for conflict zones like Afghanistan, while the Obama administration emphasized detainee policy reforms, transparency, and strategic communications. The Trump administration intensified sanctions, travel restrictions, and designations of foreign terrorist organizations, reflecting a more aggressive posture. Biden’s recent orders have focused on transparency and safeguarding intelligence activities, signaling a cautious recalibration. Across administrations, these orders reveal an ongoing tension between security imperatives and adherence to legal and ethical standards.",
-      "potential_impact": "These executive actions aimed to protect U.S. citizens and military personnel while addressing threats from foreign nationals and specific countries. However, they also raised concerns about adverse effects on detainees, refugees, and Muslim communities, potentially exacerbating vulnerabilities and fueling perceptions of discrimination. The complexity of counterterrorism policies has implications for international aid recipients, diplomatic relations, and human rights, with critics highlighting risks of prolonged detention without due process, limited transparency, and challenges in balancing security with civil liberties.",
-      "generated_at": "2026-02-09T03:31:26.802Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -1661,6 +1661,27 @@
       "model_used": "gpt-4.1-mini"
     },
     {
+      "theme_id": "visa-policy",
+      "theme_name": "Visa Policy",
+      "order_count": 14,
+      "presidents": [
+        {
+          "president_id": "donald-trump",
+          "president_name": "Donald Trump",
+          "order_count": 11
+        },
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
+          "order_count": 3
+        }
+      ],
+      "summary": "Visa policy executive orders have reflected contrasting presidential priorities, with a marked shift from Obama’s targeted sanctions and administrative adjustments toward Trump’s expansive restrictions and enforcement-focused measures. While Obama’s orders emphasized diplomatic sanctions related to Iran and streamlined federal hiring for foreign service employees, Trump’s orders prioritized national security through broad travel suspensions, enhanced vetting, and policies aimed at limiting visa eligibility. This shift underscores a trajectory from nuanced sanction implementation to sweeping controls on foreign entry and visa program integrity, highlighting evolving concerns over security and economic impacts.",
+      "potential_impact": "These executive actions primarily sought to protect U.S. citizens and domestic workers by restricting visa access and tightening entry for foreign nationals, especially from designated countries. However, these measures also raised concerns about adversely affecting lawful visa holders, refugees, and asylum seekers, as well as complicating the lives of foreign nationals connected to sanctioned individuals. Critics noted risks of due process challenges, potential discrimination, and unintended disruptions to legitimate travel, business, and humanitarian activities, illustrating the delicate balance between security interests and individual rights.",
+      "generated_at": "2026-12-15T10:26:18.030Z",
+      "model_used": "gpt-4.1-mini"
+    },
+    {
       "theme_id": "criminal-justice-reform",
       "theme_name": "Criminal Justice Reform",
       "order_count": 13,
@@ -1762,27 +1783,6 @@
       "summary": "Executive actions on retirement security have evolved to address the financial well-being of a diverse workforce including federal employees, military personnel, veterans, and foreign service officers. While earlier orders focused on pay adjustments and advisory councils to enhance financial literacy, later actions introduced digital tools and addressed emerging risks such as climate-related financial impacts. Approaches varied, with some administrations emphasizing pay equity and behavioral insights, and others prioritizing access to retirement savings, reflecting shifting priorities in securing retirement stability amid changing workforce demographics.",
       "potential_impact": "These orders aimed to bolster retirement security for federal and military personnel, veterans, and working-age adults, potentially improving income stability and access to financial resources. However, concerns arose about uneven pay increases across regions, possible morale effects, and challenges in program accessibility for underserved populations, including low-income families and minority youth. Adjustments to pay and benefits also raised questions about impacts on small businesses, rural communities, and certain sectors, highlighting the complex balance between strengthening retirement systems and managing diverse stakeholder interests.",
       "generated_at": "2026-05-05T15:18:15.019Z",
-      "model_used": "gpt-4.1-mini"
-    },
-    {
-      "theme_id": "visa-policy",
-      "theme_name": "Visa Policy",
-      "order_count": 13,
-      "presidents": [
-        {
-          "president_id": "donald-trump",
-          "president_name": "Donald Trump",
-          "order_count": 10
-        },
-        {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 3
-        }
-      ],
-      "summary": "Visa policy under recent presidencies has evolved from a nuanced approach emphasizing sanctions and targeted restrictions to a more expansive use of executive power aimed at tightening entry and employment pathways. While earlier orders focused on sanctioning individuals connected to human rights abuses and national security threats, later actions broadened to include sweeping travel suspensions and stricter visa program enforcement. This shift reflects changing priorities around national security, labor market protection, and immigration control, often intertwining diplomatic sanctions with immigration regulation in complex ways.",
-      "potential_impact": "These visa policies aimed to protect U.S. citizens and workers by curbing perceived security risks and prioritizing American employment but also placed significant burdens on foreign nationals, visa holders, and refugees. Restrictions on entry, visa eligibility, and refugee admissions raised concerns about due process, potential discrimination against certain nationalities, and the humanitarian consequences of limiting asylum opportunities. Business sectors reliant on foreign talent and international cooperation faced compliance challenges, while affected individuals grappled with uncertainty and constrained mobility.",
-      "generated_at": "2026-09-23T17:36:33.146Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -3201,6 +3201,32 @@
       "model_used": "gpt-4.1-mini"
     },
     {
+      "theme_id": "violence-against-women",
+      "theme_name": "Violence Against Women",
+      "order_count": 6,
+      "presidents": [
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
+          "order_count": 3
+        },
+        {
+          "president_id": "donald-trump",
+          "president_name": "Donald Trump",
+          "order_count": 2
+        },
+        {
+          "president_id": "joe-biden",
+          "president_name": "Joseph R. Biden Jr.",
+          "order_count": 1
+        }
+      ],
+      "summary": "Executive actions addressing violence against women have spanned a range of approaches, from establishing advisory councils and national action plans under the Obama administration to more contentious policies in the Trump era focused on gender ideology and foreign extremism. Biden’s contributions have included efforts to address violence affecting Indigenous communities, reflecting a broadened scope that integrates public safety with cultural sensitivity. Across administrations, these orders have intertwined domestic protections with global initiatives, highlighting the complex interplay between advocacy, enforcement, and interagency coordination in combating gender-based violence.",
+      "potential_impact": "These executive orders aimed to benefit women, domestic violence survivors, and human trafficking victims, while also extending support to vulnerable groups like refugees and individuals with disabilities. However, concerns arose about bureaucratic delays, resource limitations, and the potential exclusion or negative impact on marginalized populations, including transgender and LGBTQ+ individuals, asylum seekers, and tribal communities. Observers noted risks related to privacy for survivors, diplomatic tensions abroad, and challenges balancing sovereignty with expanded law enforcement roles, underscoring the delicate balance between protection efforts and unintended consequences.",
+      "generated_at": "2026-12-15T10:26:21.551Z",
+      "model_used": "gpt-4.1-mini"
+    },
+    {
       "theme_id": "arts-and-humanities",
       "theme_name": "Arts and Humanities",
       "order_count": 5,
@@ -3266,32 +3292,6 @@
       "summary": "Executive orders addressing the environmental review process have reflected divergent priorities between administrations, balancing infrastructure development with environmental safeguards. The Obama era focused on coordinating energy development and trade-related authorities, aiming to streamline permitting while considering indigenous and rural community interests. In contrast, the Trump administration emphasized accelerating federal permitting and expanding resource extraction, promoting economic growth through timber and data center projects but raising concerns about expedited reviews potentially compromising environmental protections and community input, particularly for vulnerable populations.",
       "potential_impact": "These orders sought to benefit workers in energy, construction, and rural sectors by facilitating faster project approvals and job creation. However, the accelerated timelines and streamlined processes raised worries about insufficient environmental review, risking harm to environmental justice communities, tribal populations, and indigenous peoples reliant on natural resources. Observers noted that prioritizing economic and infrastructure goals could marginalize non-union workers and undermine long-term sustainability, potentially exposing vulnerable communities to environmental degradation and reduced influence over decisions affecting their lands and livelihoods.",
       "generated_at": "2025-12-15T08:48:49.785Z",
-      "model_used": "gpt-4.1-mini"
-    },
-    {
-      "theme_id": "violence-against-women",
-      "theme_name": "Violence Against Women",
-      "order_count": 5,
-      "presidents": [
-        {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 3
-        },
-        {
-          "president_id": "joe-biden",
-          "president_name": "Joseph R. Biden Jr.",
-          "order_count": 1
-        },
-        {
-          "president_id": "donald-trump",
-          "president_name": "Donald Trump",
-          "order_count": 1
-        }
-      ],
-      "summary": "Executive orders addressing violence against women reveal evolving approaches to combating gender-based violence and promoting women's safety both domestically and globally. The Obama administration laid foundational efforts by establishing advisory councils and national action plans focused on prevention and international cooperation. Subsequent orders under Biden expanded attention to Indigenous communities and criminal justice reforms, while the Trump administration’s approach controversially framed gender identity in ways that complicated traditional protections. These varied strategies highlight the challenge of balancing policy innovation with cultural and institutional resistance.",
-      "potential_impact": "These executive actions sought to benefit a broad spectrum of women, domestic violence survivors, and human trafficking victims, aiming to improve safety, justice, and economic participation. However, concerns emerged about bureaucratic delays, inconsistent implementation, and resource limitations that might hinder timely support. Some orders risked unintended consequences for transgender and LGBTQ+ individuals and raised questions about sovereignty and adequate funding in Tribal communities. The balance between expanding protections and respecting cultural complexities remains a critical tension in these efforts.",
-      "generated_at": "2025-12-15T08:48:46.301Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -3482,6 +3482,32 @@
       "summary": "Executive actions on biotechnology and biomanufacturing reflect a dual focus on fostering innovation and safeguarding national security, with administrations balancing support for domestic scientific advancement against concerns over foreign influence. While orders under both Biden and Trump administrations emphasized enhancing the bioeconomy and research safety, Biden’s directives notably prioritized sustainability and robust security reviews, whereas Trump’s actions concentrated on advisory structures and pest elimination. These efforts collectively aim to accelerate technological leadership while navigating complex regulatory and geopolitical challenges inherent in rapidly evolving bio-industries.",
       "potential_impact": "These executive orders sought to benefit a diverse range of stakeholders, including scientific researchers, technology workers, agricultural communities, and entrepreneurial ventures, by providing opportunities for workforce development and innovation. However, they also raised concerns about potentially exacerbating inequities for underserved populations and minority-serving institutions, imposing burdens on small farmers and researchers, and restricting foreign participation. Heightened security measures and regulatory scrutiny risk slowing collaboration and innovation, while increased oversight could create uncertainty for businesses reliant on foreign investment, underscoring the delicate balance between progress and protection.",
       "generated_at": "2026-10-02T18:08:12.544Z",
+      "model_used": "gpt-4.1-mini"
+    },
+    {
+      "theme_id": "human-trafficking",
+      "theme_name": "Human Trafficking",
+      "order_count": 5,
+      "presidents": [
+        {
+          "president_id": "donald-trump",
+          "president_name": "Donald Trump",
+          "order_count": 3
+        },
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
+          "order_count": 1
+        },
+        {
+          "president_id": "joe-biden",
+          "president_name": "Joseph R. Biden Jr.",
+          "order_count": 1
+        }
+      ],
+      "summary": "Executive actions addressing human trafficking have evolved to balance enhanced protections with complex enforcement challenges. While the Obama administration focused on strengthening safeguards in federal contracts to prevent trafficking, subsequent orders under Trump expanded scrutiny on financial systems and national security concerns linked to trafficking networks. The Biden administration emphasized improving public safety and justice for Native American and Indigenous communities, highlighting the intersection of trafficking with tribal sovereignty. Together, these orders reflect a multifaceted approach combining victim support, law enforcement coordination, and regulatory oversight.",
+      "potential_impact": "These executive orders aimed to benefit a diverse set of vulnerable populations, including trafficking victims, law enforcement officers across federal and local levels, and Indigenous communities. However, concerns arose that heightened compliance requirements could unintentionally burden federal contractors and limit employment opportunities for visa holders and undocumented immigrants. Additionally, increased federal involvement in tribal matters raised worries about respecting tribal autonomy. Privacy issues and potential jurisdictional conflicts also posed risks, while exclusions tied to immigration status and organizational affiliations threatened access to loan forgiveness and public service roles for some affected individuals.",
+      "generated_at": "2026-12-15T10:26:24.736Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -3808,32 +3834,6 @@
       "summary": "Executive orders addressing financial literacy have sought to enhance financial capability among diverse and often underserved populations, particularly focusing on low-income families and youth. Initiatives ranged from establishing advisory councils to promote education for young Americans to expanding access to retirement savings tools and facilitating redemption of savings bonds. While these efforts aimed to improve financial knowledge and asset building, approaches differed in scope and emphasis, reflecting varying strategies on public-private collaboration, digitization, and targeted support across administrations.",
       "potential_impact": "These orders intended to benefit vulnerable groups such as low-income individuals, students, and minority communities by providing resources and tools to improve financial well-being. However, concerns arose around equitable access, with challenges related to technology comfort, culturally relevant content, and data privacy potentially limiting effectiveness. Additionally, some orders risked inadvertently disadvantaging certain populations, including religious organizations and those less able to navigate digital systems, highlighting the complexity of delivering inclusive financial literacy programs.",
       "generated_at": "2026-05-05T15:18:19.187Z",
-      "model_used": "gpt-4.1-mini"
-    },
-    {
-      "theme_id": "human-trafficking",
-      "theme_name": "Human Trafficking",
-      "order_count": 4,
-      "presidents": [
-        {
-          "president_id": "donald-trump",
-          "president_name": "Donald Trump",
-          "order_count": 2
-        },
-        {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 1
-        },
-        {
-          "president_id": "joe-biden",
-          "president_name": "Joseph R. Biden Jr.",
-          "order_count": 1
-        }
-      ],
-      "summary": "Executive actions addressing human trafficking have navigated a complex terrain balancing victim protections with regulatory oversight. While Obama’s order targeted safeguarding federal contracts from trafficking risks, Biden’s focused on public safety and justice for Native American communities amid the crisis of missing indigenous persons. Trump’s orders intertwined financial system integrity and public service loan policies with anti-trafficking goals, reflecting an approach that linked economic measures to broader law enforcement efforts. Across administrations, these orders reveal evolving strategies to enhance protections, strengthen enforcement, and incorporate marginalized groups into anti-trafficking frameworks.",
-      "potential_impact": "These executive orders aimed to benefit vulnerable populations including trafficking victims, indigenous communities, and domestic violence survivors by improving protections and justice mechanisms. However, concerns emerged that intensified compliance demands on federal contractors and stricter eligibility criteria for loan forgiveness programs might inadvertently restrict opportunities for undocumented immigrants, DACA recipients, and nonprofit workers. Additionally, heightened federal involvement in Tribal jurisdictions raised questions about preserving tribal sovereignty and ensuring culturally sensitive victim services without overburdening local governance structures.",
-      "generated_at": "2026-05-22T15:45:29.624Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -4956,5 +4956,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-13T04:58:26.047Z"
+  "generated_at": "2026-12-15T10:26:24.737Z"
 }
