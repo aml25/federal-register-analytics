@@ -476,12 +476,12 @@
     {
       "theme_id": "federal-law-enforcement",
       "theme_name": "Federal Law Enforcement",
-      "order_count": 33,
+      "order_count": 34,
       "presidents": [
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 19
+          "order_count": 20
         },
         {
           "president_id": "barack-obama",
@@ -494,9 +494,9 @@
           "order_count": 7
         }
       ],
-      "summary": "Federal law enforcement executive orders reveal evolving priorities across administrations, balancing enforcement, public safety, and institutional integrity. While Obama’s directives emphasized coordination and structural clarity within justice agencies, Trump’s tenure marked an assertive expansion of enforcement actions, including market integrity and crime emergencies, often intertwining national security and economic interests. Biden’s approach introduced focused reforms addressing public trust, gun violence, and indigenous communities, reflecting attempts to enhance accountability and community safety. These shifting strategies illustrate the complex interplay between strengthening federal law enforcement capabilities and responding to contemporary societal challenges.",
-      "potential_impact": "These orders predominantly aimed to empower federal law enforcement officers and support crime victims, shaping the landscape of public safety and justice. However, they also raised concerns about negative effects on undocumented immigrants, low-income populations, and businesses, with some enforcement measures potentially intensifying risks for vulnerable groups. Balancing the protection of civil servants and citizens against the unintended consequences of aggressive prosecution or expanded immunities remains a delicate issue, highlighting tensions between security objectives and safeguarding individual rights within diverse communities.",
-      "generated_at": "2026-12-13T04:58:22.856Z",
+      "summary": "Executive orders addressing federal law enforcement reveal varied presidential priorities in balancing enforcement, public safety, and administrative continuity. While Obama’s directives often focused on enhancing investigative capacities and interagency coordination, Trump’s numerous orders emphasized stringent enforcement, including crime emergencies and regulatory adjustments, alongside innovative areas like digital asset oversight. Biden’s approach shifted toward reforming policing practices and addressing specific community safety concerns, reflecting evolving challenges in public trust and violence prevention. These contrasting strategies highlight the complexity in managing federal law enforcement amid changing social and technological landscapes.",
+      "potential_impact": "The executive orders aimed to strengthen protections for federal officers and crime victims while enhancing public safety, yet they also raised concerns about potential adverse effects on marginalized populations, such as undocumented immigrants and low-income communities. Efforts to bolster enforcement and accountability sometimes risked overreach or strained relations with state and local agencies. Additionally, expanding law enforcement immunities and international cooperation sparked debates over oversight and civil liberties, illustrating the delicate balance between security objectives and the rights of diverse groups within society.",
+      "generated_at": "2026-12-16T21:28:17.399Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -1260,6 +1260,32 @@
       "model_used": "gpt-4.1-mini"
     },
     {
+      "theme_id": "state-local-law-enforcement-support",
+      "theme_name": "State/Local Law Enforcement Support",
+      "order_count": 18,
+      "presidents": [
+        {
+          "president_id": "donald-trump",
+          "president_name": "Donald Trump",
+          "order_count": 15
+        },
+        {
+          "president_id": "barack-obama",
+          "president_name": "Barack Obama",
+          "order_count": 2
+        },
+        {
+          "president_id": "joe-biden",
+          "president_name": "Joseph R. Biden Jr.",
+          "order_count": 1
+        }
+      ],
+      "summary": "Executive actions supporting state and local law enforcement have evolved significantly across administrations, reflecting differing priorities around public safety and community engagement. While Obama’s orders emphasized federal partnership and equipment support, the Trump administration pursued a robust agenda focused on expanding law enforcement resources, enhancing crime reduction efforts, and intensifying border and immigration enforcement. Biden’s contribution highlights attention to Native American public safety and justice. This trajectory underscores the ongoing tension between empowering law enforcement agencies and addressing broader social and community concerns.",
+      "potential_impact": "These orders aimed to bolster law enforcement officers and local governments, particularly benefiting urban, tribal, and crime victim communities through enhanced resources and coordination. However, they also raised concerns over the potential negative effects on undocumented immigrants, Hispanic/Latino populations, and other marginalized groups, who might face increased policing and enforcement measures. The provision of military-grade equipment and aggressive crime reduction strategies heightened fears about civil liberties, community trust, and disproportionate impacts on minority and low-income populations.",
+      "generated_at": "2026-12-16T21:28:21.192Z",
+      "model_used": "gpt-4.1-mini"
+    },
+    {
       "theme_id": "racial-equity",
       "theme_name": "Racial Equity",
       "order_count": 17,
@@ -1283,32 +1309,6 @@
       "summary": "Executive orders addressing racial equity have evolved from foundational efforts under Obama to more expansive initiatives during the Biden administration, which authored the majority of such orders. Biden’s approach emphasizes comprehensive federal engagement, targeting educational equity through culturally specific initiatives and reinforcing trust in government services. Earlier orders often focused on policing reforms and public health disparities, while recent actions integrate environmental justice, voting access, and economic empowerment, illustrating a broadening understanding of systemic inequities and the need for coordinated, multi-agency responses.",
       "potential_impact": "These executive orders aim to benefit historically marginalized communities, including African Americans, Hispanic/Latino populations, Native Americans, and low-income groups, by promoting equitable access to education, healthcare, and economic opportunities. However, efforts to reform policing and expand social supports have faced concerns about enforcement limitations, resource allocation, and potential resistance from affected institutions like law enforcement and small businesses. Implementation challenges, such as uneven agency coordination and infrastructure gaps in tribal areas, also risk limiting the reach and effectiveness of these policies.",
       "generated_at": "2025-12-15T08:45:30.268Z",
-      "model_used": "gpt-4.1-mini"
-    },
-    {
-      "theme_id": "state-local-law-enforcement-support",
-      "theme_name": "State/Local Law Enforcement Support",
-      "order_count": 17,
-      "presidents": [
-        {
-          "president_id": "donald-trump",
-          "president_name": "Donald Trump",
-          "order_count": 14
-        },
-        {
-          "president_id": "barack-obama",
-          "president_name": "Barack Obama",
-          "order_count": 2
-        },
-        {
-          "president_id": "joe-biden",
-          "president_name": "Joseph R. Biden Jr.",
-          "order_count": 1
-        }
-      ],
-      "summary": "Executive actions supporting state and local law enforcement have evolved notably across administrations, with a marked intensification during the Trump era. Early orders under Obama focused on coordination and equipment support, while Trump’s numerous directives emphasized expanding law enforcement resources, enhancing public safety through aggressive crime reduction, and restoring access to military-style equipment. Biden’s contribution highlights attention to Native American communities and addressing specific justice challenges. These policies reflect differing priorities in balancing public safety goals with community relations and federal-state-tribal collaboration.",
-      "potential_impact": "These executive orders aimed to bolster law enforcement capabilities and local government roles, particularly benefiting officers and crime victims, while addressing public safety in urban and tribal communities. However, concerns arose about the potential for increased militarization, civil liberties risks, and disproportionate impacts on marginalized populations including undocumented immigrants, Hispanic/Latino, African American, and Native American groups. The emphasis on stringent enforcement and equipment provision raised fears of exacerbating tensions, undermining trust, and complicating coordination among diverse communities.",
-      "generated_at": "2025-12-15T08:45:28.274Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -1476,12 +1476,12 @@
     {
       "theme_id": "crime-reduction",
       "theme_name": "Crime Reduction",
-      "order_count": 15,
+      "order_count": 16,
       "presidents": [
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 11
+          "order_count": 12
         },
         {
           "president_id": "joe-biden",
@@ -1494,9 +1494,9 @@
           "order_count": 1
         }
       ],
-      "summary": "Executive action on crime reduction has evolved through contrasting approaches that reflect differing priorities and strategies. Early efforts emphasized reform and building trust between law enforcement and communities, as seen in initiatives to modernize policing practices. Subsequent actions, particularly under one administration, prioritized aggressive crime reduction through expanded law enforcement powers and public safety task forces, often focusing on urban centers and reentry programs. More recent orders have sought to address specific issues such as gun violence, indigenous safety, and school security, blending enforcement with targeted protective measures. This progression highlights a complex balancing act between enhancing public safety and addressing systemic challenges in criminal justice.",
-      "potential_impact": "These executive orders aimed to benefit a broad spectrum of groups, including law enforcement officers at various levels, crime victims, and urban communities facing heightened crime rates. However, concerns arose about potential negative consequences for marginalized populations such as undocumented immigrants, low-income families, and certain racial and ethnic groups, who could face increased policing and surveillance. Observers noted risks of over-policing, civil rights infringements, and inadequate support for mental health needs, suggesting that while the policies sought to enhance safety, they also carried the possibility of deepening distrust and systemic inequities in affected communities.",
-      "generated_at": "2025-12-15T08:45:50.815Z",
+      "summary": "Executive actions on crime reduction have evolved notably across recent administrations, reflecting differing priorities and strategies. The Trump administration emphasized bolstering law enforcement capabilities, particularly through numerous task forces and commissions aimed at aggressive crime reduction and public safety enhancements, often focusing on urban and tribal communities. In contrast, Obama’s and Biden’s orders incorporated broader reform elements, such as improving policing practices and addressing systemic issues like gun violence and missing Indigenous persons, signaling a more nuanced approach that balances enforcement with community engagement and justice system improvements.",
+      "potential_impact": "These executive orders were designed to benefit law enforcement officers at various levels, crime victims, and vulnerable communities such as urban and tribal populations, as well as individuals facing mental health challenges. However, concerns emerged about potential negative repercussions, including increased policing and surveillance of marginalized groups, heightened risks for undocumented immigrants and low-income families, and the possibility of over-policing leading to civil rights tensions. Observers worried that some measures might inadvertently undermine trust and hinder rehabilitation efforts for formerly incarcerated individuals and other affected populations.",
+      "generated_at": "2026-12-16T21:28:25.199Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -1684,12 +1684,12 @@
     {
       "theme_id": "criminal-justice-reform",
       "theme_name": "Criminal Justice Reform",
-      "order_count": 13,
+      "order_count": 14,
       "presidents": [
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 6
+          "order_count": 7
         },
         {
           "president_id": "joe-biden",
@@ -1702,9 +1702,9 @@
           "order_count": 3
         }
       ],
-      "summary": "Executive actions on criminal justice reform have predominantly centered on military justice and detainee treatment, reflecting evolving priorities across administrations. Obama’s orders emphasized detainee review and closure of Guantanamo Bay, signaling a shift toward humane treatment and legal process reforms. Trump’s directives often focused on amendments to the Manual for Courts-Martial and crime prevention, with a notable emphasis on regulatory overcriminalization. Biden continued refining military justice procedures and sought to enhance policing accountability, illustrating a blend of procedural updates and public trust initiatives within the justice system.",
-      "potential_impact": "These orders aimed primarily to benefit military personnel, veterans, and law enforcement while addressing detainee rights and crime victims’ concerns. However, complexities in military legal reforms raised issues about defendants’ fair trial rights and potential morale effects among service members. Diplomatic challenges arose from detainee transfers, affecting foreign relations and Muslim communities abroad. Observers also noted risks of inconsistent application and delayed justice for accused individuals, underscoring tensions between security, fairness, and operational readiness within the criminal justice landscape.",
-      "generated_at": "2025-12-15T08:46:17.816Z",
+      "summary": "Executive actions on criminal justice reform have predominantly focused on military justice, with a series of amendments to the Manual for Courts-Martial spanning the Obama, Trump, and Biden administrations. These changes reflect evolving approaches to balancing discipline, fairness, and accountability within the armed forces, alongside efforts to address detention policies such as the closure of Guantanamo Bay. While Trump’s orders emphasized crime prevention and regulatory reform, Biden’s initiatives sought to enhance policing practices, illustrating a complex interplay between national security priorities and justice system improvements.",
+      "potential_impact": "These orders primarily aimed to benefit active-duty military personnel, veterans, and federal law enforcement, while also addressing the conditions of detainees and crime victims. However, concerns emerged about the potential negative effects on defendants’ due process rights, formerly incarcerated individuals, and vulnerable populations, including low-income groups and certain immigrant communities. The reforms risked creating legal uncertainties and operational challenges, especially within military justice, which could influence morale, fairness perceptions, and diplomatic relations with foreign governments tasked with accepting transferred detainees.",
+      "generated_at": "2026-12-16T21:28:28.688Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -4956,5 +4956,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-15T10:26:24.737Z"
+  "generated_at": "2026-12-16T21:28:28.690Z"
 }

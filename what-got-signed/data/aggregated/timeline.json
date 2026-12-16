@@ -6,8 +6,12 @@
       "quarter_name": "Q4 2026",
       "president_id": "donald-trump",
       "president_name": "Donald Trump",
-      "order_count": 8,
+      "order_count": 9,
       "top_themes": [
+        {
+          "id": "federal-law-enforcement",
+          "name": "Federal Law Enforcement"
+        },
         {
           "id": "tax-policy-tax-reform",
           "name": "Tax Policy / Tax Reform"
@@ -23,13 +27,9 @@
         {
           "id": "rural-development",
           "name": "Rural Development"
-        },
-        {
-          "id": "economic-recovery-post-crisis",
-          "name": "Economic Recovery (Post-Crisis)"
         }
       ],
-      "theme_summary": "Donald Trump signed 8 executive orders focused on the themes of tax policy / tax reform, agricultural policy, transportation infrastructure, and 2 others.",
+      "theme_summary": "Donald Trump signed 9 executive orders focused on the themes of federal law enforcement, tax policy / tax reform, agricultural policy, and 2 others.",
       "order_ids": [
         "14435",
         "14436",
@@ -38,7 +38,8 @@
         "14439",
         "14440",
         "14441",
-        "14442"
+        "14442",
+        "14443"
       ]
     },
     {
@@ -2741,5 +2742,5 @@
       ]
     }
   ],
-  "generated_at": "2026-12-15T10:25:56.812Z"
+  "generated_at": "2026-12-16T21:28:05.951Z"
 }
