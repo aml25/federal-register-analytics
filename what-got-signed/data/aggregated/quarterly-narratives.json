@@ -8,13 +8,13 @@
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 9
+          "order_count": 10
         }
       ],
-      "total_order_count": 9,
-      "summary": "In the final quarter of 2026, President Donald Trump's executive actions centered on reinforcing federal law enforcement capabilities and addressing economic challenges through targeted tax relief and sanctions. Efforts to support rural and agricultural sectors came alongside measures aimed at improving women's health and reducing housing costs, highlighting a blend of social and economic priorities. Notably, the administration implemented sanctions against Russia and Iran while increasing tariffs on energy imports, signaling a tough stance on foreign policy and trade. These moves reflected a strategic attempt to balance domestic recovery with geopolitical assertiveness amid ongoing global tensions.",
-      "potential_impact": "The quarter's executive orders aimed to benefit a diverse group including federal and state law enforcement officers, agricultural workers, rural communities, and women, with a focus on improving public safety, economic stability, and health outcomes. However, concerns arose that temporary diesel tax relief might favor larger agribusinesses over small farmers, while increased tariffs and sanctions risked job losses in the energy sector and complications for businesses dependent on imports. Additionally, foreign nationals and vulnerable populations such as refugees and asylum seekers faced heightened restrictions, underscoring the complex social and economic trade-offs embedded in this policy agenda.",
-      "generated_at": "2026-12-16T21:28:13.860Z",
+      "total_order_count": 10,
+      "summary": "In the final quarter of 2026, President Trump’s executive orders reflected a multifaceted approach to national challenges, emphasizing law enforcement, economic recovery, and international relations. Key directives included enhancing federal law enforcement structures and responses to violent crime, alongside targeted measures to provide emergency tax relief on diesel fuel aimed at supporting agricultural and transportation sectors. Simultaneously, sanctions and tariffs targeting Russia and Iran underscored a continued focus on geopolitical tensions. Orders addressing women's health and housing costs indicated a broader concern with social welfare, while administrative reforms sought to streamline federal contracting and departmental operations.",
+      "potential_impact": "These orders aimed to benefit a diverse range of populations, including federal and local law enforcement officers, crime victims, rural communities, agricultural workers, women, and seniors. However, concerns emerged that some measures, particularly diesel tax relief and tariff increases, might unevenly advantage larger businesses over small farmers and independent workers, while potentially straining federal resources for rural development. The sanctions and tariff policies posed risks of economic hardship for energy sector workers and certain corporate employees, and heightened tensions could negatively affect foreign nationals, refugees, and visa holders. Additionally, efforts to preserve cultural legacies and streamline government faced scrutiny over potential impacts on Indigenous peoples and tribal communities.",
+      "generated_at": "2026-12-17T18:08:47.231Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -1031,5 +1031,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-16T21:28:13.860Z"
+  "generated_at": "2026-12-17T18:08:47.231Z"
 }

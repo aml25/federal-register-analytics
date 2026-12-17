@@ -5,10 +5,10 @@
       "president_name": "Donald Trump",
       "term_start": 2025,
       "term_end": "present",
-      "order_count": 293,
-      "summary": "Since taking office in 2025, President Trump’s executive orders have been driven by a determined effort to reshape federal governance, enhance national security, and prioritize America’s economic competitiveness. Early in his term, a surge of directives targeted government efficiency and border security, reflecting an emphasis on streamlined operations and tightened immigration controls. Over time, the administration pivoted towards aggressive deregulation, trade protectionism through tariffs, and bolstering military readiness, all underscored by a strong America First ethos that influenced foreign policy and domestic priorities, including energy independence and redefining federal workforce management.",
-      "potential_impact": "These orders aim to benefit a broad swath of Americans, notably small business owners, military personnel, and manufacturing workers, by fostering a regulatory environment conducive to economic growth and national defense. However, the policy shifts have raised concerns about their consequences for consumers, undocumented immigrants, and environmental justice communities, who may face increased hardships. Critics worry that dismantling diversity initiatives and curtailing immigration pathways could exacerbate social inequalities, while the retreat from international cooperation might isolate vulnerable populations and diminish global engagement, affecting both U.S. citizens and foreign nationals.",
-      "generated_at": "2026-12-16T21:28:10.067Z",
+      "order_count": 294,
+      "summary": "President Trump’s executive order activity is defined by an assertive push to reshape federal governance and national security, emphasizing tariffs, deregulation, and government efficiency alongside robust homeland and border security measures. Early in the term, a swift surge of orders targeted streamlining government operations and tightening borders, while subsequent directives focused on reinforcing military readiness, bolstering the defense industrial base, and advancing America First trade and energy policies. This approach reflects a concerted effort to prioritize economic competitiveness, national security, and a reorientation of U.S. foreign engagement, aiming to consolidate domestic control and assert sovereignty.",
+      "potential_impact": "These executive orders sought to benefit a broad range of Americans, including small business owners, military personnel, and manufacturing workers, by promoting deregulation and strengthening domestic industries. However, the policies also raised concerns about their impact on vulnerable populations such as undocumented immigrants, environmental justice communities, and racial and ethnic minorities, who might face reduced protections and increased exclusion. Critics caution that the rollback of diversity initiatives and climate policies, coupled with tightened immigration enforcement, could deepen social inequities, challenge civil rights, and strain diplomatic relations, potentially affecting both domestic cohesion and international partnerships.",
+      "generated_at": "2026-12-17T18:08:43.225Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -56,5 +56,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-16T21:28:10.067Z"
+  "generated_at": "2026-12-17T18:08:43.226Z"
 }

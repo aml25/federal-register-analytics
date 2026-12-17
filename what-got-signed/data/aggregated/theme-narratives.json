@@ -65,12 +65,12 @@
     {
       "theme_id": "federal-workforce-management",
       "theme_name": "Federal Workforce Management",
-      "order_count": 92,
+      "order_count": 93,
       "presidents": [
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 40
+          "order_count": 41
         },
         {
           "president_id": "barack-obama",
@@ -88,9 +88,9 @@
           "order_count": 2
         }
       ],
-      "summary": "Federal workforce management has evolved through diverse executive approaches, reflecting shifting priorities on efficiency, diversity, and security. Early efforts centered on procedural clarifications like succession orders and fitness determinations, while subsequent administrations expanded focus to ethics commitments, pay adjustments, and inclusion initiatives. The Obama administration notably emphasized diversity and veteran employment, whereas Trump’s numerous orders often revisited workforce standards and security protocols. Biden continued these trends with a moderate volume, aiming to balance innovation with accountability, illustrating how executive orders shape federal employment dynamics amid changing governance philosophies.",
-      "potential_impact": "These executive actions targeted the broad spectrum of federal personnel, including civil servants, veterans, military members, and contractors, aiming to enhance workforce inclusivity, professionalism, and operational integrity. However, measures such as stringent fitness reinvestigations and ethics pledges raised concerns about potential administrative burdens and talent recruitment challenges. Security and fairness issues also emerged around clearance reciprocity and succession rules, while efforts to support women and individuals with disabilities faced structural and cultural barriers, highlighting the complex balance between policy goals and their practical effects on diverse federal employees.",
-      "generated_at": "2026-06-10T16:29:37.597Z",
+      "summary": "Federal workforce management has been a dynamic focus across recent presidencies, reflecting evolving priorities in workforce composition, ethics, and operational efficiency. While Obama’s orders often emphasized diversity, inclusion, and veteran employment, Trump's numerous directives frequently aimed at restructuring and tightening fitness standards. Biden’s actions have continued to balance workforce modernization with equity concerns. These varied approaches underscore ongoing tensions between ensuring security and transparency in federal employment and promoting a diverse, effective civil service.",
+      "potential_impact": "These executive orders sought to benefit a broad spectrum of federal employees, veterans, and specialized groups like foreign service officers, aiming to enhance career opportunities, pay equity, and ethical standards. However, some measures raised concerns about potential negative effects, including increased administrative burdens, uneven application of fitness and security criteria, and restrictions that might limit the talent pool or discourage certain candidates. The complexity and scope of these policies highlight challenges in balancing workforce integrity with inclusivity and morale.",
+      "generated_at": "2026-12-17T18:08:50.552Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -330,12 +330,12 @@
     {
       "theme_id": "national-security-information-classification",
       "theme_name": "National Security Information / Classification",
-      "order_count": 42,
+      "order_count": 43,
       "presidents": [
         {
           "president_id": "donald-trump",
           "president_name": "Donald Trump",
-          "order_count": 28
+          "order_count": 29
         },
         {
           "president_id": "barack-obama",
@@ -348,9 +348,9 @@
           "order_count": 6
         }
       ],
-      "summary": "Executive orders addressing national security information and classification have evolved to balance safeguarding sensitive materials with advancing technological and defense priorities. While earlier orders under Obama established foundational classification protocols and reforms to enhance security, the Trump administration significantly expanded executive actions, emphasizing sanctions, technological leadership, and stringent controls over classified information. Biden’s approach incorporated targeted declassification efforts and renewed emphasis on responsible AI development, reflecting a nuanced focus on transparency alongside security. These shifts illustrate how administrations navigate the tension between protecting national secrets and fostering innovation.",
-      "potential_impact": "These orders primarily targeted individuals engaged in defense, intelligence, and technology sectors, seeking to enhance security protocols and control information flow. However, they also imposed burdens on federal employees, security clearance holders, and contractors through increased compliance demands and restricted information access. Concerns arose about workplace equity, administrative challenges, and the potential chilling effect on whistleblowers and transparency advocates. Additionally, stringent clearance requirements for private and state entities raised questions about operational efficiency and equitable participation in national security efforts, while broad sanctions posed risks to foreign businesses and diplomatic relations.",
-      "generated_at": "2026-09-23T17:36:25.473Z",
+      "summary": "Executive orders addressing national security information and classification have evolved to balance strict safeguarding of sensitive data with advancing technology leadership and interagency coordination. While Obama’s directives laid foundational classification and sharing reforms, Trump’s expansive use of orders emphasized sanctions, artificial intelligence leadership, and tighter control over information flows, reflecting heightened geopolitical concerns. Biden’s more recent actions have sought to refine declassification processes and ensure secure but transparent AI development, illustrating ongoing tension between security imperatives and modernization goals within federal information management.",
+      "potential_impact": "These executive orders primarily aimed to protect and empower federal employees, military and intelligence personnel, and technology and defense sector workers by establishing rigorous standards for handling classified information. However, they also imposed increased administrative burdens and restrictions on security clearance holders and federal contractors, raising concerns about workforce morale and operational flexibility. The stringent classification measures affected transparency and information access, complicating the roles of journalists, whistleblowers, and state and local officials, while economic sanctions embedded in some orders risked unintended consequences for foreign businesses and diplomatic relations.",
+      "generated_at": "2026-12-17T18:08:53.502Z",
       "model_used": "gpt-4.1-mini"
     },
     {
@@ -4956,5 +4956,5 @@
       "model_used": "gpt-4.1-mini"
     }
   ],
-  "generated_at": "2026-12-16T21:28:28.690Z"
+  "generated_at": "2026-12-17T18:08:53.504Z"
 }
